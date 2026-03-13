@@ -9,7 +9,7 @@
 ---
 
 ## 🧰 Tech Stack
-- **Languages:** Cre Java, SQL
+- **Languages:** Core Java, SQL
 - **Backend Technologies:** Spring Framework, Hibernate, Servlets, JDBC
 - **Frontend:** HTML, CSS, JavaScript (Basics)
 - **Tools & IDEs:** Git, GitHub, Eclipse, IntelliJ IDEA
